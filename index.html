@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shubham Cyber Kadirabad Darbhanga</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500&family=Caveat&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#00C4CC;--c2:#5A32FA;--c3:#7D2AE8;--bl:#3B82F6;--bg:#F8F9FA;--tx:#1f2330;--mu:#6b7280}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 Inter,sans-serif}
+h1,h2,h3,.btn,.card b{font-family:'Plus Jakarta Sans',sans-serif}
+.grad{background:linear-gradient(120deg,var(--c1),var(--bl),var(--c2),var(--c3),var(--c1));background-size:300% 300%;animation:glide 9s ease infinite;color:#fff}
+@keyframes glide{50%{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){.grad{animation:none}.ticker-track{animation:none!important}*{transition:none!important}}
+:focus-visible{outline:3px solid var(--c3);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 8px #0001;display:flex;gap:10px;align-items:center;padding:8px 14px;flex-wrap:wrap}
+.logo{display:block;height:50px}
+#q{flex:1;min-width:150px;padding:10px 16px;border:1px solid #dfe3ea;border-radius:99px;font:inherit;background:var(--bg)}
+.btn{border:0;border-radius:99px;padding:9px 16px;font-weight:700;cursor:pointer;color:#fff}
+.btn.plain{background:#eef0f6;color:var(--tx)}
+.plus{width:42px;height:42px;padding:0;font-size:24px;line-height:1}
+.soc{display:flex;gap:6px}.soc a{width:34px;height:34px;border-radius:50%;background:#eef0f6;display:grid;place-items:center;text-decoration:none;font-size:12px;font-weight:800;color:var(--c3);transition:.2s}
+.soc a:hover{background:linear-gradient(135deg,var(--c1),var(--c3));color:#fff;transform:scale(1.12)}
+main{max-width:1150px;margin:auto;padding:14px}
+/* ---------- responsive neon banner ---------- */
+.hero{position:relative;overflow:hidden;border:3px solid #ef233c;background:#10152d;min-height:250px}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;border:2px solid #2563eb;box-shadow:inset 0 0 24px #ef233caa,0 0 22px #2563eb99}
+.hero-copy,.hero-media{position:relative;z-index:1}
+.hero-copy{padding:8px;text-shadow:0 2px 12px #0009}
+.hero-media{order:-1;min-height:185px;border:3px solid #ef233c;border-radius:20px;padding:5px;background:linear-gradient(135deg,#061b50,#07101f 50%,#3c0716);box-shadow:0 0 0 2px #2563eb,0 0 24px #ef233caa}
+.hero-media img{display:block;width:100%;height:100%;min-height:175px;object-fit:cover;border-radius:14px;background:linear-gradient(135deg,#092b66,#e11d48 48%,#0b4ea2);color:#fff}
+.hero-media-fallback{display:none;position:absolute;inset:8px;place-items:center;text-align:center;color:#fff;font-weight:800;line-height:1.35;border-radius:14px;background:linear-gradient(135deg,#092b66,#e11d48 48%,#0b4ea2)}
+.hero-media.is-fallback .hero-media-fallback{display:grid}.hero-media.is-fallback img{visibility:hidden}
+.banner-upload{display:block;position:absolute;right:12px;bottom:12px;z-index:2;padding:6px 10px;border-radius:99px;background:#fff;color:#1f2330;font-size:12px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px #0005}
+.banner-upload input{display:none}
+/* ---------- slow left-to-right service ticker ---------- */
+.service-ticker{margin:0 0 4px;overflow:hidden;border:1px solid #dbe3f3;border-radius:15px;background:#fff;box-shadow:0 2px 10px #0001;white-space:nowrap}
+.ticker-track{display:inline-flex;min-width:max-content;animation:tickerRight 95s linear infinite}
+.service-ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-item{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;font-size:14px;font-weight:700}
+.ticker-item:nth-child(odd){color:#DC2626}.ticker-item:nth-child(even){color:#2563EB}
+.ticker-divider{color:#94a3b8;font-size:19px}
+@keyframes tickerRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding:18px;min-height:0}.hero-media{order:0;min-height:150px}.hero-media img{min-height:145px}.ticker-item{padding:10px 13px;font-size:13px}}
+
+.hero{border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 240px;gap:24px;align-items:center}
+.hero h1{font-size:clamp(26px,5vw,46px);line-height:1.1;margin:0 0 10px;font-weight:800}
+.hero p{margin:0;max-width:52ch;opacity:.95}
+.owner{background:#fff;border-radius:22px;padding:10px;color:var(--tx);text-align:center;box-shadow:0 10px 30px #0003}
+.owner .ph{aspect-ratio:1;border-radius:16px;background:#eef0f6 center/cover;display:grid;place-items:center;font-size:11px;color:var(--mu);padding:8px;word-break:break-all}
+.owner label{display:block;margin-top:8px;font-size:13px;color:var(--c3);cursor:pointer;font-weight:600}
+h2{font-size:22px;margin:30px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{background:#fff;border:0;border-radius:20px;padding:14px;text-align:left;cursor:pointer;box-shadow:0 2px 10px #0001;transition:.2s;font:inherit;color:var(--tx)}
+.card:hover{transform:scale(1.04);box-shadow:0 8px 28px #7d2ae840}
+.th{height:62px;border-radius:14px;display:grid;place-items:center;font-size:28px;margin-bottom:10px;color:#fff}
+.card b{font-size:13.5px;display:block;line-height:1.3}.card small{color:var(--mu)}
+.pre{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.pre .card{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,var(--c1),var(--c3)) border-box}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.post{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 2px 10px #0001}.post img{width:100%;display:block}.post div{padding:12px}.post h3{margin:0 0 4px;font-size:16px}.post p{margin:0;color:var(--mu);white-space:pre-wrap}.post small{color:var(--mu)}.post button{float:right;border:0;background:none;color:#d33;cursor:pointer}
+.empty{color:var(--mu);padding:16px;background:#fff;border-radius:16px}
+footer{margin:40px 0 90px;text-align:center;color:var(--mu)}footer .soc{justify-content:center;margin-bottom:10px}
+dialog{border:0;border-radius:24px;padding:0;width:min(780px,96vw);max-height:92vh;box-shadow:0 20px 70px #0006}dialog::backdrop{background:#1f233088}
+.mh{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;position:sticky;top:0;z-index:2}.mh h3{margin:0}.mh button{background:#fff3;border:0;color:#fff;font-size:22px;width:36px;height:36px;border-radius:50%;cursor:pointer}
+.mb{padding:18px 20px}
+.drop{display:block;border:2px dashed var(--c3);border-radius:18px;padding:22px;text-align:center;cursor:pointer;background:#f6f3ff;margin-bottom:12px}.drop.on{background:#e6fbfc}.drop small{display:block;color:var(--mu)}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}
+.f label,.f b{font-size:12.5px;color:var(--mu)}.f b{color:var(--c3)}
+.f input,.f select,.f textarea,.mb input[type=text],.mb input[type=password],.mb textarea{width:100%;padding:8px 10px;border:1px solid #dfe3ea;border-radius:10px;font:inherit}
+.f input[type=range]{padding:0;accent-color:var(--c3)}.f input[type=color]{padding:2px;height:38px}.f textarea{min-height:110px;grid-column:1/-1}
+.ck{display:flex;gap:6px;align-items:center;font-size:14px}.ck input{width:auto}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{border:1px solid var(--c3);background:#fff;color:var(--c3);border-radius:99px;padding:5px 12px;cursor:pointer;font-weight:600}
+#pv{max-width:100%;max-height:340px;display:block;margin:12px auto;border-radius:12px;background:repeating-conic-gradient(#e8eaf0 0 25%,#fff 0 50%) 0 0/16px 16px}
+.st{background:var(--bg);border-radius:14px;padding:10px 14px;font-size:13.5px;margin-bottom:12px}.st .warn{color:#c2410c}
+#dl{width:100%;padding:13px;font-size:16px}#dl:disabled{opacity:.45}
+.note{display:flex;gap:8px;align-items:flex-start;background:#fff8c9;border-radius:14px;padding:10px;margin:8px 0}.note.done span{text-decoration:line-through;opacity:.6}.note span{flex:1;white-space:pre-wrap}.note small{display:block;color:var(--mu)}.note button{border:0;background:none;cursor:pointer}
+#cs{position:fixed;right:16px;bottom:16px;z-index:30}#cs>.btn{padding:14px 20px;box-shadow:0 8px 24px #5a32fa66}
+#csp{display:none;position:absolute;right:0;bottom:60px;width:270px;background:#fff;border-radius:20px;padding:16px;box-shadow:0 12px 40px #0004}#csp.on{display:block}
+#csp a{display:block;text-align:center;text-decoration:none;margin:8px 0}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#1f2330;color:#fff;padding:10px 18px;border-radius:99px;z-index:50;display:none}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding:22px}.owner{max-width:220px}}
+
+
+/* banner/ticker final responsive overrides */
+.hero{grid-template-columns:1.15fr 1fr}
+@media(max-width:680px){.hero{grid-template-columns:1fr}.hero-media{order:-1}}
+
+/* ---------- startup password lock ---------- */
+body.locked{overflow:hidden}
+body.locked> :not(#lock){visibility:hidden;pointer-events:none}
+#lock{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 15% 10%,#00c4cc 0,#3b82f6 34%,#5a32fa 68%,#1e153f 100%);color:#fff;overflow:auto}
+#lock[hidden]{display:none}
+.lock-card{width:min(440px,100%);padding:34px 26px 26px;border:1px solid #ffffff55;border-radius:32px;background:#ffffff18;box-shadow:0 28px 80px #16102f66;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);text-align:center;animation:lockIn .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes lockIn{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+.lock-kicker{margin:0 0 9px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.lock-card h1{margin:0;font-size:clamp(38px,10vw,58px);line-height:1.02;letter-spacing:-.04em;font-weight:800}
+.lock-hi{margin:12px 0 5px;font-family:'Noto Sans Devanagari','Inter',sans-serif;font-size:32px;font-weight:700}
+.lock-sub{margin:0 0 23px;font-size:17px;opacity:.95}
+.lock-form{display:flex;gap:9px;margin-top:10px}
+#sitePassword{min-width:0;flex:1;padding:13px 15px;border:1px solid #ffffff66;border-radius:14px;background:#ffffffee;color:#1f2330;font:inherit;outline:none}
+#sitePassword:focus{box-shadow:0 0 0 3px #fff8}
+#unlockBtn{padding:13px 19px;border:0;border-radius:14px;background:#fff;color:#4930c9;font:700 14px 'Plus Jakarta Sans',sans-serif;cursor:pointer;white-space:nowrap}
+#lockError{min-height:21px;margin:10px 0 0;color:#ffe1e1;font-size:13px}
+.lock-tip{margin:18px 0 0;font-size:11px;opacity:.7}
+@media(max-width:430px){.lock-card{padding:29px 18px 22px}.lock-form{flex-direction:column}#unlockBtn{width:100%}}
+</style></head><body class="locked">
+<div id="lock" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+  <div class="lock-card">
+    <p class="lock-kicker">Shubham Cyber · Private Access</p>
+    <h1 id="lockTitle">Hello, Shubham</h1>
+    <p class="lock-hi">नमस्ते शुभम</p>
+    <p class="lock-sub">वेबसाइट खोलने के लिए पासवर्ड दर्ज करें</p>
+    <form id="lockForm" class="lock-form" autocomplete="off">
+      <input id="sitePassword" type="password" placeholder="Password" aria-label="Website password" autocomplete="current-password" autofocus required>
+      <button id="unlockBtn" type="submit">Unlock</button>
+    </form>
+    <p id="lockError" role="alert" aria-live="polite"></p>
+    <p class="lock-tip">Tools और features password के बाद ही खुलेंगे।</p>
+  </div>
+</div>
+
+
+<header>
+<svg class="logo" viewBox="0 0 150 54" role="img" aria-label="Shubham cyber"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#00C4CC"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#7D2AE8"/></linearGradient></defs><text x="2" y="31" font-family="Dancing Script,cursive" font-weight="700" font-size="36" fill="url(#lg)">Shubham</text><text x="40" y="50" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="url(#lg)" letter-spacing="1">cyber</text></svg>
+<input id="q" type="search" placeholder="Search tools: passport, KB, PDF, signature…" aria-label="Search tools">
+<button class="btn grad plus" id="plusBtn" title="Post New Vacancy / Form Update" aria-label="Post new vacancy">+</button>
+<button class="btn plain" id="diaryBtn">📒 Note Diary</button>
+<div class="soc"><a id="wa-link" data-l="wa" href="#" title="WhatsApp">WA</a><a id="email-link" data-l="mail" href="#" title="Email">@</a><a id="insta-link" data-l="ig" href="#" title="Instagram">IG</a><a id="yt-link" data-l="yt" href="#" title="YouTube">YT</a></div>
+</header>
+<main>
+<section class="hero grad">
+  <div class="hero-media is-fallback" id="heroMedia">
+    <img id="bannerImg" src="banner.jpg" alt="Shubham Cyber neon blue and red banner" onerror="this.parentElement.classList.add('is-fallback')">
+    <div class="hero-media-fallback">Add <b>banner.jpg</b> in this folder<br>or upload your banner photo</div>
+    <label class="banner-upload">📷 Upload banner<input type="file" id="bannerFile" accept="image/*" hidden></label>
+  </div>
+  <div class="hero-copy"><h1>Shubham Cyber Kadirabad Darbhanga</h1><p>Resize photos, compress to exact KB, make passport sheets, signatures and PDFs for exam and form portals. Everything runs inside your browser, so your files never leave your phone or computer.</p></div>
+</section>
+<div class="service-ticker" aria-label="Cyber cafe services">
+  <div class="ticker-track">
+    <span class="ticker-item">Online Form Filling: Job forms (SSC, Railway, Banking), college admissions, scholarships aur exam forms bharna.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Admit Card &amp; Result: Exam admit card nikalna, result check karna aur print dena.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">ID &amp; Document Services: PAN card, Voter ID, Ayushman card, passport ya driving licence slot booking ke liye apply aur print karna.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Sarkari Yojana &amp; Certificates: Income, caste, residence certificate, pension, ration card, PM Kisan ya e-Shram jaise kaam.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Ticket Booking: Train (IRCTC), bus, flight aur hotel booking.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Printing, Scanning &amp; Photocopy: Black-and-white ya colour print, document scanning, PDF banana, photocopy aur lamination.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Photo &amp; Typing Work: Passport-size photo khichna/edit karna, resume ya biodata type karna.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Payments &amp; Banking: Bijli/mobile bill payment, recharge, money transfer ya bank account se jude basic online kaam.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Internet &amp; Gaming: Hourly internet browsing, email access aur kai jagah PC gaming.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Online Form Filling: Job forms (SSC, Railway, Banking), college admissions, scholarships aur exam forms bharna.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Admit Card &amp; Result: Exam admit card nikalna, result check karna aur print dena.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">ID &amp; Document Services: PAN card, Voter ID, Ayushman card, passport ya driving licence slot booking ke liye apply aur print karna.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Sarkari Yojana &amp; Certificates: Income, caste, residence certificate, pension, ration card, PM Kisan ya e-Shram jaise kaam.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Ticket Booking: Train (IRCTC), bus, flight aur hotel booking.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Printing, Scanning &amp; Photocopy: Black-and-white ya colour print, document scanning, PDF banana, photocopy aur lamination.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Photo &amp; Typing Work: Passport-size photo khichna/edit karna, resume ya biodata type karna.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Payments &amp; Banking: Bijli/mobile bill payment, recharge, money transfer ya bank account se jude basic online kaam.</span><span class="ticker-divider">◆</span>
+    <span class="ticker-item">Internet &amp; Gaming: Hourly internet browsing, email access aur kai jagah PC gaming.</span><span class="ticker-divider">◆</span>
+  </div>
+</div>
+
+<h2>Exam &amp; Form Quick Presets</h2><div class="grid pre" id="presets"></div>
+<h2>Latest Forms &amp; Vacancies</h2><div class="board" id="board"></div>
+<div id="tools"></div>
+</main>
+<footer><div class="soc"><a data-l="wa" href="#">WA</a><a data-l="mail" href="#">@</a><a data-l="ig" href="#">IG</a><a data-l="yt" href="#">YT</a></div>© Shubham Cyber, Kadirabad, Darbhanga</footer>
+
+<div id="cs"><div id="csp"><b>Customer Service</b><p style="margin:4px 0;color:#6b7280">Form fill-up, photo or PDF help.</p><a class="btn grad" data-l="wa" href="#">WhatsApp us</a><a class="btn grad" data-l="tel" href="#">Call now</a><a class="btn plain" data-l="mail" href="#">Email an inquiry</a></div><button class="btn grad" id="csBtn">💬 Customer Service</button></div>
+<div id="toast" role="status"></div>
+
+<dialog id="ws"><div class="mh grad"><h3 id="wsT"></h3><button data-x aria-label="Close">×</button></div><div class="mb" id="wsB"></div></dialog>
+
+<dialog id="pm"><div class="mh grad"><h3>Post New Vacancy / Form Update</h3><button data-x aria-label="Close">×</button></div><div class="mb">
+<div id="pin1"><p>Owner PIN required.</p><input type="password" id="pin" placeholder="Enter PIN" autocomplete="off"><p><button class="btn grad" id="pinOk">Unlock</button></p></div>
+<div id="pin2" hidden><p><input type="file" id="pimg" accept="image/*"></p><p><input type="text" id="ptitle" placeholder="Title, e.g. Bihar Police New Form Fill-up Started"></p><p><textarea id="pdesc" rows="4" placeholder="Description, last date, documents needed…"></textarea></p><button class="btn grad" id="pub">Publish</button></div></div></dialog>
+
+<dialog id="dp"><div class="mh grad"><h3>Owner PIN Required</h3><button data-x aria-label="Close">×</button></div><div class="mb"><p>Note Diary खोलने के लिए Owner PIN डालें।</p><input type="password" id="dPin" placeholder="Owner PIN" autocomplete="off"><p><button class="btn grad" id="dPinOk">Unlock Diary</button></p><p id="dPinErr" class="st warn" hidden>Wrong PIN</p></div></dialog>
+
+<dialog id="dm"><div class="mh grad"><h3>Note Diary / Pending Tasks</h3><button data-x aria-label="Close">×</button></div><div class="mb"><textarea id="ntx" rows="3" placeholder="Customer name, pending work, reminder…"></textarea><p><button class="btn grad" id="nadd">Save note</button></p><div id="nl"></div></div></dialog>
+
+<script>
+
+const CFG={pin:'@@8544',wa:'https://wa.me/918809342351',mail:'EMAIL_ID_PLACEHOLDER',ig:'INSTAGRAM_LINK_PLACEHOLDER',yt:'YOUTUBE_LINK_PLACEHOLDER',tel:'+918809342351'};
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+
+/* ---------- startup password gate ---------- */
+const SITE_PASSWORD_HASH='eb5083c913f3e9f22f2e2730a559119f23d00a50645da1b78bed331675f10caf';
+const toHex=buf=>[...new Uint8Array(buf)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function unlockSite(password){
+  const hash=toHex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(password)));
+  return hash===SITE_PASSWORD_HASH;
+}
+$('#lockForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const input=$('#sitePassword'),error=$('#lockError'),button=$('#unlockBtn');
+  button.disabled=true;error.textContent='Checking…';
+  try{
+    if(await unlockSite(input.value)){
+      document.body.classList.remove('locked');$('#lock').hidden=true;input.value='';
+    }else{error.textContent='गलत पासवर्ड! कृपया सही पासवर्ड डालें।';input.select()}
+  }catch{error.textContent='इस browser में secure unlock उपलब्ध नहीं है।'}
+  button.disabled=false;
+});
+
+const LS=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},SV=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{toast('Storage full or blocked')}};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',2600)}
+$$('[data-l]').forEach(a=>{const v=CFG[a.dataset.l];a.href=/PLACEHOLDER/.test(v)?'#':a.dataset.l=='mail'?'mailto:'+v:a.dataset.l=='tel'?'tel:'+v:v});
+$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target==d||e.target.dataset.x!==undefined)d.close()}));
+$('#csBtn').onclick=()=>$('#csp').classList.toggle('on');
+
+/* ---------- tool catalogue: name, category, icon, flags, preset ---------- */
+const T=[],t=(n,c,e,f,p={})=>T.push({n,c,e,f,p});
+/* flags: S size I dpi K kb Q quality X format R rotate F filters T text B background D border C crop V censor-area Y shape M multi-merge N sheet Z split H handwriting G signature L logo E picker P pdf W multiple/bulk */
+const KBS=[50,100,150,200,250,300,400,500,1024,2048];
+t('20–50 KB JPG','Quick','🗜','KQSXR',{fmt:'jpeg',kbMin:20,kb:50,chips:[['200 × 230 px',{w:200,h:230,u:'px'}],['Keep original size',{w:'',h:''}]]});
+t('10–50 KB JPG','Quick','📉','KQSXR',{fmt:'jpeg',kbMin:10,kb:50,chips:[['132 × 170 px',{w:132,h:170,u:'px'}],['Keep original size',{w:'',h:''}]]});
+t('50–100 KB JPG','Quick','📦','KQSXR',{fmt:'jpeg',kbMin:50,kb:100});
+t('200 × 230 Pixels','Quick','🖼','SKXR',{w:200,h:230,fmt:'jpeg'});
+t('3.5 × 4.5 cm Passport','Quick','🛂','SIKXR',{w:3.5,h:4.5,u:'cm',dpi:300,fmt:'jpeg'});
+t('Custom KB (1–1000 KB)','Quick','🎚','KQXSR',{kb:100,fmt:'jpeg'});
+t('Passport Photo Maker','Most Used','🛂','SIBNXRK',{w:3.5,h:4.5,u:'cm',dpi:300,sheet:'a4',bg:'white',fmt:'jpeg'});
+t('Reduce Image Size in KB','Most Used','📉','KQX',{kb:50,fmt:'jpeg'});
+t('Increase Image Size in KB','Most Used','📈','KX',{kb:200,kbMin:200,inc:1,fmt:'jpeg',q:98});
+t('Resize by Pixel / cm / mm / inch','Most Used','📐','SIXK',{w:'',h:'',fmt:'jpeg'});
+t('Text to Handwriting','Most Used','✍️','HX',{tx:'Type your text here',tc:'#1a2a8c',fmt:'jpeg'});
+t('Photo Collage Maker','Most Used','🧩','MSXK',{lay:'grid',gap:10,fmt:'jpeg'});
+t('Digital Signature Maker','Most Used','🖋','GSIXK',{w:6,h:2,u:'cm',dpi:300,tx:'Your Name',fmt:'jpeg'});
+t('Resize Signature (6×2 cm / 50×20 mm)','Most Used','✒️','SIKXR',{w:6,h:2,u:'cm',dpi:300,kb:50,fit:'contain',fmt:'jpeg',chips:[['6 × 2 cm',{w:6,h:2,u:'cm'}],['50 × 20 mm',{w:50,h:20,u:'mm'}]]});
+t('Add Name & DOB on Photo','Basic & Exam Editing','🏷','TSKX',{tm:'strip',w:200,h:230,kb:50,fmt:'jpeg',ts:7});
+t('Blur / Solid Background','Basic & Exam Editing','🎨','BSXK',{bg:'blur',w:600,h:600,fit:'contain',fmt:'jpeg',chips:[['White',{bg:'white'}],['Red',{bg:'red'}],['Blur',{bg:'blur'}]]});
+t('Rotate & Flip','Basic & Exam Editing','🔄','RXK',{fmt:'jpeg'});
+t('Freehand Crop','Basic & Exam Editing','✂️','CXK',{fmt:'jpeg'});
+t('Circle Crop','Basic & Exam Editing','⭕','YSX',{shape:'circle',w:800,h:800,fmt:'png'});
+t('Square Crop','Basic & Exam Editing','⬛','SXK',{w:800,h:800,fmt:'jpeg'});
+t('Round Corners','Basic & Exam Editing','▢','YX',{shape:'round',rad:12,fmt:'png'});
+t('Change Aspect Ratio','Basic & Exam Editing','↔️','SBXK',{w:16,h:9,u:'px',fit:'contain',bg:'white',fmt:'jpeg',chips:[['1:1',{w:1080,h:1080}],['4:5',{w:1080,h:1350}],['16:9',{w:1920,h:1080}]]});
+t('Watermark Image','Basic & Exam Editing','💧','TXK',{tm:'mark',tx:'Shubham Cyber',ts:8,tc:'#ffffff',fmt:'jpeg'});
+t('Add Text to Image','Basic & Exam Editing','🔤','TXK',{tm:'bottom',tx:'Your text',ts:8,tc:'#ffffff',fmt:'jpeg'});
+t('Add Logo to Image','Basic & Exam Editing','🏷','LXK',{fmt:'jpeg'});
+t('Merge Photo & Signature','Basic & Exam Editing','🧷','MSXK',{lay:'v',gap:0,fmt:'jpeg',kb:100});
+t('Join Multiple Images','Basic & Exam Editing','🔗','MSXK',{lay:'h',gap:0,fmt:'jpeg'});
+t('Split Image','Basic & Exam Editing','🔪','ZX',{rows:1,cols:2,fmt:'jpeg'});
+t('Image Colour Picker','Basic & Exam Editing','🎯','E');
+t('Remove Image Metadata (EXIF)','Basic & Exam Editing','🧹','XQ',{fmt:'jpeg',q:95});
+t('Beautify Image','Filters & Quality','✨','FXK',{br:108,co:112,wm:10,fmt:'jpeg'});
+t('Blur Image','Filters & Quality','🌫','FXK',{bl:6,fmt:'jpeg'});
+t('Blur / Pixelate Face','Filters & Quality','🙈','VXK',{cl:30,ct:15,cr:30,cb:45,cm:'blur',fmt:'jpeg'});
+t('Censor Photo','Filters & Quality','⬜','VXK',{cl:20,ct:20,cr:20,cb:20,cm:'pixel',fmt:'jpeg'});
+t('Adjust Contrast','Filters & Quality','🌗','FXK',{co:130,fmt:'jpeg'});
+t('Grayscale','Filters & Quality','🩶','FXK',{gr:100,fmt:'jpeg'});
+t('Black & White','Filters & Quality','◐','FXK',{gr:100,co:190,br:105,fmt:'jpeg'});
+t('Pixel Art','Filters & Quality','👾','FXK',{px:12,fmt:'png'});
+t('Motion Blur','Filters & Quality','💨','FXK',{mb:30,fmt:'jpeg'});
+t('Add Border','Filters & Quality','🖼','DXK',{bw:30,bc:'#7D2AE8',fmt:'jpeg'});
+t('Add White Border','Filters & Quality','⬜','DXK',{bw:40,bc:'#ffffff',fmt:'jpeg'});
+t('DPI Converter (200 / 300 / 600)','Filters & Quality','🔎','IXSK',{dpi:300,fmt:'jpeg'});
+t('PAN Card Photo (213×213)','Official & Social Sizes','🪪','SKXR',{w:213,h:213,kb:50,fmt:'jpeg'});
+t('PAN Card Signature (400×200)','Official & Social Sizes','✍️','SKXR',{w:400,h:200,kb:50,fit:'contain',fmt:'jpeg'});
+t('SSC Photo (200×230, 20–50 KB)','Official & Social Sizes','🏛','SKXR',{w:200,h:230,kbMin:20,kb:50,fmt:'jpeg'});
+t('UPSC Photo (350×350)','Official & Social Sizes','🇮🇳','SKXR',{w:350,h:350,kbMin:20,kb:300,fmt:'jpeg'});
+t('PSC Photo (3.5×4.5 cm, ≤100 KB)','Official & Social Sizes','📋','SIKXR',{w:3.5,h:4.5,u:'cm',kb:100,fmt:'jpeg'});
+t('A4 Size','Official & Social Sizes','📄','SIKXR',{w:21,h:29.7,u:'cm',dpi:300,fit:'contain',fmt:'jpeg'});
+t('35 mm × 45 mm','Official & Social Sizes','📏','SIKXR',{w:35,h:45,u:'mm',dpi:300,fmt:'jpeg'});
+t('2 × 2 Inch','Official & Social Sizes','🔲','SIKXR',{w:2,h:2,u:'in',dpi:300,fmt:'jpeg'});
+t('3 × 4 Inch','Official & Social Sizes','📐','SIKXR',{w:3,h:4,u:'in',dpi:300,fmt:'jpeg'});
+t('600 × 600 Pixels','Official & Social Sizes','🟦','SKXR',{w:600,h:600,fmt:'jpeg'});
+t('Instagram (No Crop)','Official & Social Sizes','📸','SBXK',{w:1080,h:1080,fit:'contain',bg:'white',fmt:'jpeg'});
+t('Instagram Grid Maker','Official & Social Sizes','🔳','ZX',{rows:3,cols:3,fmt:'jpeg'});
+t('WhatsApp DP','Official & Social Sizes','🟢','YSX',{w:500,h:500,shape:'circle',fmt:'png'});
+t('YouTube Banner (2560×1440)','Official & Social Sizes','▶️','SXK',{w:2560,h:1440,fmt:'jpeg'});
+t('Convert JPG / PNG / WEBP / BMP / ICO','Formats & PDF','🔁','XQ',{fmt:'png'});
+t('Image to PDF','Formats & PDF','📑','PWQ',{});
+t('PDF to JPG','Formats & PDF','📤','WXQ',{pdf:1,fmt:'jpeg',q:92});
+t('Image to PDF under KB / MB','Formats & PDF','🗂','PWK',{kb:100,kbs:KBS});
+t('Bulk Resizer & Compressor','Formats & PDF','⚡','WSKXQ',{kb:100,fmt:'jpeg',chips:[['200 × 230',{w:200,h:230,u:'px'}]]});
+
+/* ---------- controls ---------- */
+const F={S:[['w','Width','n'],['h','Height','n'],['u','Unit','s',['px','cm','mm','in']],['fit','Fit','s',['cover','contain','stretch']]],
+I:[['dpi','DPI','s',[72,96,150,200,300,600]]],
+K:[['kbMin','Min KB (optional)','n'],['kb','Target / max KB','n'],['kb','1 – 1000 KB','r',[1,1000]]],
+Q:[['q','Quality % (used if KB empty)','r',[5,100]]],
+X:[['fmt','Format','s',['jpeg','png','webp','bmp','ico']]],
+R:[['rot','Rotate °','s',[0,90,180,270]],['fh','Flip horizontal','k'],['fv','Flip vertical','k']],
+F:[['br','Brightness %','r',[40,180]],['co','Contrast %','r',[40,220]],['wm','Warmth','r',[0,80]],['bl','Blur px','r',[0,20]],['gr','Grayscale %','r',[0,100]],['px','Pixel size','r',[0,40]],['mb','Motion blur','r',[0,60]]],
+T:[['tx','Text / Name','t'],['tx2','DOB / line 2','t'],['ts','Text size %','r',[2,20]],['tc','Colour','c'],['tm','Style','s',['strip','mark','top','center','bottom']]],
+B:[['bg','Fill empty area / background','s',['none','white','red','blue','blur','custom']],['bgc','Custom colour','c']],
+D:[['bw','Border px','r',[0,200]],['bc','Border colour','c']],
+C:[['cl','Crop left %','r',[0,90]],['ct','Crop top %','r',[0,90]],['cr','Crop right %','r',[0,90]],['cb','Crop bottom %','r',[0,90]]],
+V:[['cl','Area left %','r',[0,95]],['ct','Area top %','r',[0,95]],['cr','Area right %','r',[0,95]],['cb','Area bottom %','r',[0,95]],['cm','Effect','s',['blur','pixel']]],
+Y:[['shape','Shape','s',['none','circle','round']],['rad','Corner radius %','r',[0,50]]],
+M:[['lay','Layout','s',['h','v','grid']],['gap','Gap px','r',[0,80]]],
+N:[['sheet','Print sheet','s',['none','a4','4x6']]],
+Z:[['rows','Rows','n'],['cols','Columns','n']],
+H:[['tx','Type your text','x'],['tc','Ink colour','c']],
+G:[['tx','Name for signature','t'],['tc','Ink colour','c']]};
+const D={u:'px',dpi:300,fit:'cover',q:85,fmt:'jpeg',bg:'none',bgc:'#ffffff',bw:0,bc:'#ffffff',rot:0,fh:0,fv:0,br:100,co:100,wm:0,bl:0,gr:0,px:0,mb:0,tx:'',tx2:'',ts:6,tc:'#000000',tm:'mark',cl:0,ct:0,cr:0,cb:0,shape:'none',rad:12,lay:'h',gap:0,sheet:'none',rows:2,cols:2,cm:'blur',kb:'',kbMin:'',w:'',h:''};
+let cur,s,imgs=[],logo=null,files=[],last=null,tok=0,timer;
+const has=k=>cur.f.includes(k);
+const ctl=([k,l,ty,o])=>{const v=s[k]??'',a=`data-k="${k}"`;
+if(ty=='r')return`<div class=f><label>${l}: </label><b>${v}</b><input ${a} type=range min=${o[0]} max=${o[1]} value="${v||o[0]}"></div>`;
+if(ty=='s')return`<div class=f><label>${l}</label><select ${a}>${o.map(x=>`<option ${x==v?'selected':''}>${x}</option>`).join('')}</select></div>`;
+if(ty=='k')return`<label class=ck><input ${a} type=checkbox ${v?'checked':''}> ${l}</label>`;
+if(ty=='x')return`<div class=f style="grid-column:1/-1"><label>${l}</label><textarea ${a}>${esc(v)}</textarea></div>`;
+return`<div class=f><label>${l}</label><input ${a} type=${ty=='n'?'number':ty=='c'?'color':'text'} step=any value="${esc(v)}"></div>`};
+
+/* ---------- workspace ---------- */
+function openTool(i){cur=T[i];s={...D,...cur.p};imgs=[];logo=null;last=null;files=[];
+const gen=has('H')||has('G'),multi=has('M')||has('W')||has('P');
+let chips=cur.p.chips||[];if(cur.p.kbs)chips=cur.p.kbs.map(k=>[k>=1024?k/1024+' MB':k+' KB',{kb:k}]);else if(has('K'))chips=[...chips,['1 MB',{kb:1024}],['2 MB',{kb:2048}]];cur.ch=chips;
+$('#wsT').textContent=cur.n;
+$('#wsB').innerHTML=(gen?'':`<label class=drop id=dz><input type=file id=fi hidden accept="${cur.p.pdf?'application/pdf,image/*':'image/*'}" ${multi?'multiple':''}><b>Tap to choose ${multi?'images':'an image'} or drop here</b><small>Files stay on your device${has('M')?' · select 2 or more':''}</small></label>`)+
+(has('L')?'<p class=f><label>Logo image</label><input type=file id=lg accept=image/*></p>':'')+
+(chips.length?`<div class=chips>${chips.map((c,j)=>`<button data-c=${j}>${c[0]}</button>`).join('')}</div>`:'')+
+`<div class=ctl>${[...cur.f].map(k=>(F[k]||[]).map(ctl).join('')).join('')}</div><canvas id=pv></canvas><div class=st id=st>${gen?'':'Upload a photo to begin.'}</div><button class="btn grad" id=dl disabled>⬇ Download</button>`;
+const fi=$('#fi'),dz=$('#dz');
+if(fi){fi.onchange=()=>load([...fi.files]);dz.ondragover=e=>{e.preventDefault();dz.classList.add('on')};dz.ondragleave=()=>dz.classList.remove('on');dz.ondrop=e=>{e.preventDefault();dz.classList.remove('on');load([...e.dataTransfer.files])}}
+const lg=$('#lg');if(lg)lg.onchange=()=>{const im=new Image();im.onload=()=>{logo=im;sched()};im.src=URL.createObjectURL(lg.files[0])};
+$('#wsB').onclick=e=>{const c=e.target.dataset.c;if(c!==undefined)setS(cur.ch[c][1])};
+$('#dl').onclick=download;$('#pv').onclick=pick;
+$('#ws').showModal();if(gen)sched()}
+function setS(o){Object.assign(s,o);for(const k in o)$$(`[data-k="${k}"]`).forEach(x=>{x.value=o[k];if(x.type=='range')x.previousElementSibling.textContent=o[k]});sched()}
+$('#wsB').addEventListener('input',e=>{const x=e.target,k=x.dataset.k;if(!k)return;s[k]=x.type=='checkbox'?+x.checked:x.value;
+$$(`[data-k="${k}"]`).forEach(o=>{if(o!==x&&o.type!='checkbox')o.value=s[k];if(o.type=='range')o.previousElementSibling.textContent=o.value});sched()});
+const PDFJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+async function pdfPages(f){if(!window.pdfjsLib){await new Promise((ok,no)=>{const e=document.createElement('script');e.src=PDFJS+'pdf.min.js';e.onload=ok;e.onerror=no;document.head.appendChild(e)});pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.js'}
+const d=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise,o=[];for(let n=1;n<=d.numPages;n++){const p=await d.getPage(n),v=p.getViewport({scale:2}),c=mk(v.width,v.height);await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;o.push(c)}return o}
+async function load(fs){try{const multi=has('M')||has('W')||has('P');fs=fs.slice(0,multi?60:1);files=fs;imgs=[];
+for(const f of fs){if(f.type=='application/pdf')imgs.push(...await pdfPages(f));else imgs.push(await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=URL.createObjectURL(f)}))}
+sched()}catch{toast('Could not open that file. Use JPG, PNG, WEBP or PDF.')}}
+
+/* ---------- image engine ---------- */
+const dm=x=>[x.naturalWidth||x.width,x.naturalHeight||x.height],mk=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
+const px=(v,u)=>u=='cm'?v/2.54*s.dpi:u=='mm'?v/25.4*s.dpi:u=='in'?v*s.dpi:v;
+const tb=(c,ty,q)=>new Promise(r=>c.toBlob(r,ty,q));
+const COL={white:'#fff',red:'#d71920',blue:'#2a6fdb'};
+function pipeline(src){const[W,H]=dm(src),r=+s.rot,sw=r%180?H:W,sh=r%180?W:H,a=mk(sw,sh),x=a.getContext('2d');
+x.translate(sw/2,sh/2);x.rotate(r*Math.PI/180);x.scale(s.fh?-1:1,s.fv?-1:1);x.drawImage(src,-W/2,-H/2);
+const cr=has('C'),cx=cr?s.cl/100*sw:0,cy=cr?s.ct/100*sh:0,cw=Math.max(1,cr?sw-cx-s.cr/100*sw:sw),ch=Math.max(1,cr?sh-cy-s.cb/100*sh:sh);
+let tw=cw,th=ch;if(has('S')&&(+s.w||+s.h)){let w=px(+s.w,s.u),h=px(+s.h,s.u);if(w&&!h)h=w*ch/cw;if(h&&!w)w=h*cw/ch;tw=Math.round(w);th=Math.round(h)}
+const b=mk(tw,th),bx=b.getContext('2d');
+const sc=s.fit=='stretch'?null:(s.fit=='contain'?Math.min(tw/cw,th/ch):Math.max(tw/cw,th/ch)),dw=sc?cw*sc:tw,dh=sc?ch*sc:th,dx=(tw-dw)/2,dy=(th-dh)/2;
+if(has('B')&&s.bg=='blur'){bx.filter='blur(22px)';const k=Math.max(tw/cw,th/ch);bx.drawImage(a,cx,cy,cw,ch,(tw-cw*k)/2,(th-ch*k)/2,cw*k,ch*k);bx.filter='none'}
+else if(has('B')&&s.bg!='none'){bx.fillStyle=s.bg=='custom'?s.bgc:COL[s.bg];bx.fillRect(0,0,tw,th)}
+if(has('F')){const f=`brightness(${s.br}%) contrast(${s.co}%) sepia(${s.wm}%) blur(${s.bl}px) grayscale(${s.gr}%)`,m=+s.mb;
+if(m>0)for(let i=0;i<10;i++){bx.globalAlpha=1/(i+1);bx.filter=f;bx.drawImage(a,cx,cy,cw,ch,dx+(i-4.5)*m/4.5,dy,dw,dh)}
+else{bx.filter=f;bx.drawImage(a,cx,cy,cw,ch,dx,dy,dw,dh)}bx.globalAlpha=1;bx.filter='none';
+if(+s.px>1){const q=mk(tw/s.px,th/s.px);q.getContext('2d').drawImage(b,0,0,q.width,q.height);bx.clearRect(0,0,tw,th);bx.imageSmoothingEnabled=false;bx.drawImage(q,0,0,tw,th);bx.imageSmoothingEnabled=true}}
+else bx.drawImage(a,cx,cy,cw,ch,dx,dy,dw,dh);
+if(has('V')){const rx=s.cl/100*tw,ry=s.ct/100*th,rw=Math.max(2,tw-rx-s.cr/100*tw),rh=Math.max(2,th-ry-s.cb/100*th),q=mk(rw,rh);q.getContext('2d').drawImage(b,rx,ry,rw,rh,0,0,rw,rh);
+bx.save();bx.beginPath();bx.rect(rx,ry,rw,rh);bx.clip();
+if(s.cm=='blur'){bx.filter='blur(14px)';bx.drawImage(q,rx,ry)}else{const k=Math.max(4,Math.round(rw/10)),p=mk(rw/k,rh/k);p.getContext('2d').drawImage(q,0,0,p.width,p.height);bx.imageSmoothingEnabled=false;bx.drawImage(p,rx,ry,rw,rh)}bx.restore()}
+if(has('L')&&logo){const[lw,lh]=dm(logo),k=tw*.2/lw;bx.drawImage(logo,tw-lw*k-tw*.03,th-lh*k-tw*.03,lw*k,lh*k)}
+if(has('T')&&s.tx){const fs=Math.max(8,th*s.ts/100);bx.font=`700 ${fs}px Inter,sans-serif`;bx.textAlign='center';bx.textBaseline='middle';
+if(s.tm=='strip'){const lines=[s.tx,s.tx2].filter(Boolean),sh2=fs*1.25*lines.length+fs*.5;bx.fillStyle='#fff';bx.fillRect(0,th-sh2,tw,sh2);bx.fillStyle='#000';lines.forEach((l,i)=>bx.fillText(l,tw/2,th-sh2+fs*.25+fs*1.25*(i+.5)+fs*.1,tw*.96))}
+else if(s.tm=='mark'){bx.save();bx.translate(tw/2,th/2);bx.rotate(-.5);bx.globalAlpha=.4;bx.fillStyle=s.tc;const w=bx.measureText(s.tx).width+fs*2,n=Math.ceil(Math.hypot(tw,th)/Math.min(w,fs*3));for(let i=-n;i<=n;i++)for(let j=-n;j<=n;j++)bx.fillText(s.tx,i*w,j*fs*3);bx.restore()}
+else{bx.fillStyle=s.tc;bx.shadowColor='#0008';bx.shadowBlur=fs/5;const y=s.tm=='top'?fs:s.tm=='center'?th/2:th-fs;bx.fillText(s.tx,tw/2,y,tw*.96)}}
+let o=b;const bw=has('D')?+s.bw:0;if(bw){o=mk(tw+2*bw,th+2*bw);const ox=o.getContext('2d');ox.fillStyle=s.bc;ox.fillRect(0,0,o.width,o.height);ox.drawImage(b,bw,bw)}
+if(has('Y')&&s.shape!='none'){const ox=o.getContext('2d'),w=o.width,h=o.height;ox.globalCompositeOperation='destination-in';ox.beginPath();
+if(s.shape=='circle')ox.ellipse(w/2,h/2,w/2,h/2,0,0,7);else ox.roundRect(0,0,w,h,Math.min(w,h)*s.rad/100);ox.fill();ox.globalCompositeOperation='source-over'}
+if(has('N')&&s.sheet!='none')o=sheet(o);return o}
+function sheet(p){const[W,H]=s.sheet=='a4'?[2480,3508]:[1200,1800],c=mk(W,H),x=c.getContext('2d'),g=24,m=60;x.fillStyle='#fff';x.fillRect(0,0,W,H);
+const cs=Math.floor((W-2*m+g)/(p.width+g)),rs=Math.floor((H-2*m+g)/(p.height+g));if(cs<1||rs<1)return p;const ox=(W-(cs*(p.width+g)-g))/2;
+for(let r=0;r<rs;r++)for(let q=0;q<cs;q++)x.drawImage(p,ox+q*(p.width+g),m+r*(p.height+g));return c}
+function compose(){const n=imgs.length,g=+s.gap,L=s.lay;let c,x;
+if(L=='h'){const h=Math.min(...imgs.map(i=>dm(i)[1])),ws=imgs.map(i=>dm(i)[0]*h/dm(i)[1]);c=mk(ws.reduce((a,b)=>a+b,0)+g*(n-1),h);x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);let p=0;imgs.forEach((i,k)=>{x.drawImage(i,p,0,ws[k],h);p+=ws[k]+g})}
+else if(L=='v'){const w=Math.min(...imgs.map(i=>dm(i)[0])),hs=imgs.map(i=>dm(i)[1]*w/dm(i)[0]);c=mk(w,hs.reduce((a,b)=>a+b,0)+g*(n-1));x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);let p=0;imgs.forEach((i,k)=>{x.drawImage(i,0,p,w,hs[k]);p+=hs[k]+g})}
+else{const cl=Math.ceil(Math.sqrt(n)),rw=Math.ceil(n/cl),S=600;c=mk(cl*S+g*(cl+1),rw*S+g*(rw+1));x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+imgs.forEach((i,k)=>{const[w,h]=dm(i),f=Math.max(S/w,S/h),X=g+(k%cl)*(S+g),Y=g+Math.floor(k/cl)*(S+g);x.save();x.beginPath();x.rect(X,Y,S,S);x.clip();x.drawImage(i,X+(S-w*f)/2,Y+(S-h*f)/2,w*f,h*f);x.restore()})}return c}
+function split(c){const o=[],R=Math.max(1,+s.rows|0),C=Math.max(1,+s.cols|0),w=c.width/C,h=c.height/R;for(let r=0;r<R;r++)for(let q=0;q<C;q++){const p=mk(w,h);p.getContext('2d').drawImage(c,q*w,r*h,w,h,0,0,p.width,p.height);o.push(p)}return o}
+async function hand(){await document.fonts.load('44px Caveat');const c=mk(1240,1754),x=c.getContext('2d');x.fillStyle='#fffef8';x.fillRect(0,0,1240,1754);x.strokeStyle='#cfe3f5';x.lineWidth=2;for(let y=150;y<1700;y+=56){x.beginPath();x.moveTo(60,y);x.lineTo(1180,y);x.stroke()}
+x.fillStyle=s.tc;x.font='44px Caveat';let y=146;(s.tx||'').split('\n').forEach(p=>{let l='';p.split(' ').forEach(w=>{if(x.measureText(l+w).width>1100){x.fillText(l,70,y);y+=56;l=''}l+=w+' '});x.fillText(l,70,y);y+=56});return c}
+async function sig(){await document.fonts.load('80px "Dancing Script"');const w=Math.round(px(+s.w||6,s.u)),h=Math.round(px(+s.h||2,s.u)),c=mk(w,h),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.fillStyle=s.tc;let f=h*.7;x.font=`700 ${f}px "Dancing Script"`;
+while(x.measureText(s.tx||'Your Name').width>w*.9&&f>8){f-=4;x.font=`700 ${f}px "Dancing Script"`}x.textBaseline='middle';x.textAlign='center';x.fillText(s.tx||'Your Name',w/2,h/2);return c}
+
+/* ---------- encoding ---------- */
+const flat=c=>{const f=mk(c.width,c.height),x=f.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,f.width,f.height);x.drawImage(c,0,0);return f};
+function bmp(c){c=flat(c);const w=c.width,h=c.height,d=c.getContext('2d').getImageData(0,0,w,h).data,rs=(w*3+3)&~3,z=54+rs*h,b=new DataView(new ArrayBuffer(z));b.setUint16(0,0x424D);b.setUint32(2,z,true);b.setUint32(10,54,true);b.setUint32(14,40,true);b.setInt32(18,w,true);b.setInt32(22,h,true);b.setUint16(26,1,true);b.setUint16(28,24,true);b.setUint32(34,rs*h,true);
+for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=((h-1-y)*w+x)*4,o=54+y*rs+x*3;b.setUint8(o,d[i+2]);b.setUint8(o+1,d[i+1]);b.setUint8(o+2,d[i])}return new Blob([b],{type:'image/bmp'})}
+async function ico(c){const m=Math.min(1,256/Math.max(c.width,c.height)),k=mk(c.width*m,c.height*m);k.getContext('2d').drawImage(c,0,0,k.width,k.height);const p=new Uint8Array(await(await tb(k,'image/png')).arrayBuffer()),h=new DataView(new ArrayBuffer(22));
+h.setUint16(2,1,true);h.setUint16(4,1,true);h.setUint8(6,k.width%256);h.setUint8(7,k.height%256);h.setUint16(10,1,true);h.setUint16(12,32,true);h.setUint32(14,p.length,true);h.setUint32(18,22,true);return new Blob([h,p],{type:'image/x-icon'})}
+/* JPEG/WEBP: binary-search quality to fit max bytes; shrink pixels only when allowed */
+async function fit(c,ty,maxB,allowScale){let cv=ty=='image/jpeg'?flat(c):c,b,warn='';
+if(!maxB){return{b:await tb(cv,ty,s.q/100),cv}}
+for(let i=0;i<14;i++){let lo=.02,hi=.98,best=null;for(let j=0;j<8;j++){const m=(lo+hi)/2,x=await tb(cv,ty,m);if(x.size<=maxB){best=x;lo=m}else hi=m}
+if(best){b=best;break}if(!allowScale)break;const n=mk(cv.width*.9,cv.height*.9);n.getContext('2d').drawImage(cv,0,0,n.width,n.height);cv=n}
+if(!b){b=await tb(cv,ty,.02);warn='Cannot reach the target at this pixel size. Try a larger KB or smaller dimensions.'}return{b,cv,warn}}
+async function jpgBytes(c,maxB,minB,allowScale){const{b,cv,warn}=await fit(c,'image/jpeg',maxB,allowScale);let u=new Uint8Array(await b.arrayBuffer());
+if(+s.dpi&&u[2]==255&&u[3]==224){const d=+s.dpi;u[13]=1;u[14]=d>>8;u[15]=d&255;u[16]=d>>8;u[17]=d&255}
+if(minB&&u.length<minB){const n=Math.min(maxB||1e12,minB+1024),p=new Uint8Array(n);p.set(u);u=p}return{u,w:cv.width,h:cv.height,warn}}
+function mkpdf(p){const E=new TextEncoder(),a=[],o=[];let L=0;const add=x=>{x=typeof x=='string'?E.encode(x):x;a.push(x);L+=x.length},n=p.length;add('%PDF-1.4\n');
+o[1]=L;add('1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n');o[2]=L;add(`2 0 obj<</Type/Pages/Count ${n}/Kids[${p.map((_,i)=>`${3+3*i} 0 R`).join(' ')}]>>endobj\n`);
+p.forEach((g,i)=>{const b=3+3*i,W=g.w*.75,H=g.h*.75,cs=`q ${W} 0 0 ${H} 0 0 cm /I Do Q`;
+o[b]=L;add(`${b} 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${W} ${H}]/Contents ${b+1} 0 R/Resources<</XObject<</I ${b+2} 0 R>>>>>>endobj\n`);
+o[b+1]=L;add(`${b+1} 0 obj<</Length ${cs.length}>>stream\n${cs}\nendstream endobj\n`);
+o[b+2]=L;add(`${b+2} 0 obj<</Type/XObject/Subtype/Image/Width ${g.w}/Height ${g.h}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${g.u.length}>>stream\n`);add(g.u);add('\nendstream endobj\n')});
+const x=L,N=3*n+3;add(`xref\n0 ${N}\n0000000000 65535 f \n`);for(let i=1;i<N;i++)add(String(o[i]).padStart(10,'0')+' 00000 n \n');add(`trailer<</Size ${N}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);return new Blob(a,{type:'application/pdf'})}
+async function encodeAll(cs){const kb=+s.kb||0,min=(+s.kbMin||0)*1024,scale=!(has('S')&&(+s.w&&+s.h));
+if(has('P')){const per=kb?Math.max(2000,(kb*1024-1500)/cs.length-300*0):0,pg=[];let warn='';for(const c of cs){const r=await jpgBytes(c,per,0,true);pg.push(r);warn=warn||r.warn}return[{b:mkpdf(pg),w:pg[0].w,h:pg[0].h,ext:'pdf',n:cs.length,warn}]}
+const f=s.fmt,out=[];for(const c of cs){let b,w=c.width,h=c.height,warn='';
+if(f=='bmp')b=bmp(c);else if(f=='ico')b=await ico(c);
+else if(f=='jpeg'){const r=await jpgBytes(c,kb*1024,min,scale);b=new Blob([r.u],{type:'image/jpeg'});w=r.w;h=r.h;warn=r.warn}
+else if(f=='webp'){const r=await fit(c,'image/webp',kb*1024,scale);b=r.b;w=r.cv.width;h=r.cv.height;warn=r.warn||''}
+else b=await tb(c,'image/png');
+out.push({b,w,h,ext:f=='jpeg'?'jpg':f,warn})}return out}
+
+/* ---------- run / preview / download ---------- */
+const sched=()=>{clearTimeout(timer);timer=setTimeout(run,250)};
+async function run(){const my=++tok,st=$('#st'),dl=$('#dl');if(!st)return;
+try{let cs;
+if(has('H'))cs=[await hand()];else if(has('G'))cs=[await sig()];
+else{if(!imgs.length)return;if(has('M')&&imgs.length<2){st.textContent='Select at least 2 images.';return}
+const srcs=has('M')?[compose()]:has('W')||has('P')?imgs:[imgs[0]];cs=[];srcs.forEach(x=>{const c=has('Y')||has('N')||has('S')||has('F')||has('B')||has('D')||has('T')||has('C')||has('V')||has('R')||has('L')?pipeline(x):x;if(has('Z'))cs.push(...split(c));else cs.push(c)})}
+st.textContent='Processing…';dl.disabled=true;const res=await encodeAll(cs);if(my!=tok)return;last=res;
+const c=cs[0],pv=$('#pv'),k=Math.min(1,1000/c.width);pv.width=c.width*k;pv.height=c.height*k;pv.getContext('2d').drawImage(c,0,0,pv.width,pv.height);
+const tot=res.reduce((a,r)=>a+r.b.size,0),r0=res[0],before=files.reduce((a,f)=>a+f.size,0),cm=(v)=>(v/s.dpi*2.54).toFixed(1);
+st.innerHTML=(before?`<b>Before:</b> ${(before/1024).toFixed(1)} KB · ${dm(imgs[0]).join('×')} px<br>`:'')+`<b>After:</b> ${(tot/1024).toFixed(1)} KB · ${r0.w}×${r0.h} px (${cm(r0.w)}×${cm(r0.h)} cm at ${s.dpi} DPI)${res.length>1?` · ${res.length} files`:''}${r0.n?` · ${r0.n} pages`:''}`+(r0.warn?`<br><span class=warn>${r0.warn}</span>`:'')+(has('E')?'<br>Tap the preview to pick a colour.':'');
+dl.disabled=false}catch(e){console.error(e);st.textContent='Something went wrong. Try a smaller image or different settings.'}}
+function download(){if(!last)return;last.forEach((r,i)=>setTimeout(()=>{const a=document.createElement('a');a.href=URL.createObjectURL(r.b);a.download=`shubham-cyber-${cur.n.replace(/[^a-z0-9]+/gi,'-').slice(0,24)}${last.length>1?'-'+(i+1):''}.${r.ext}`;a.click()},i*350))}
+function pick(e){if(!has('E'))return;const c=e.target,r=c.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)*c.width/r.width),y=Math.floor((e.clientY-r.top)*c.height/r.height),d=c.getContext('2d').getImageData(x,y,1,1).data,h='#'+[...d.slice(0,3)].map(v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();
+$('#st').innerHTML=`<b style="background:${h};padding:2px 18px;border-radius:6px;border:1px solid #ccc"> </b> ${h} · rgb(${d[0]}, ${d[1]}, ${d[2]})`;navigator.clipboard?.writeText(h).then(()=>toast('Copied '+h))}
+
+/* ---------- homepage ---------- */
+const GR=['#00C4CC,#3B82F6','#3B82F6,#5A32FA','#5A32FA,#7D2AE8','#00C4CC,#7D2AE8','#7D2AE8,#ec4899','#00C4CC,#22c55e'];
+const card=(x,i)=>`<button class=card data-i=${i} data-n="${esc(x.n.toLowerCase())}"><div class=th style="background:linear-gradient(135deg,${GR[i%6]})">${x.e}</div><b>${x.n}</b></button>`;
+$('#presets').innerHTML=T.map((x,i)=>x.c=='Quick'?card(x,i):'').join('');
+const cats=[...new Set(T.filter(x=>x.c!='Quick').map(x=>x.c))];
+$('#tools').innerHTML=cats.map(c=>`<section data-cat><h2>${c}</h2><div class=grid>${T.map((x,i)=>x.c==c?card(x,i):'').join('')}</div></section>`).join('');
+document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openTool(+c.dataset.i)});
+$('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();$$('#tools .card').forEach(c=>c.style.display=c.dataset.n.includes(v)?'':'none');$$('[data-cat]').forEach(s2=>s2.style.display=[...s2.querySelectorAll('.card')].some(c=>c.style.display!='none')?'':'none')};
+
+/* top banner image: use banner.jpg when present, otherwise keep upload fallback */
+const bannerFile=$('#bannerFile');
+if(bannerFile)bannerFile.onchange=e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);$('#bannerImg').src=u;$('#heroMedia').classList.remove('is-fallback')};
+$('#bannerImg').onload=()=>$('#heroMedia').classList.remove('is-fallback');
+
+/* owner photo */
+const shrink=(f,m,cb)=>{const i=new Image();i.onload=()=>{const k=Math.min(1,m/Math.max(i.width,i.height)),c=mk(i.width*k,i.height*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.72))};i.src=URL.createObjectURL(f)};
+const setOwner=u=>{const o=$('#ownerImg');if(!o)return;o.style.backgroundImage=`url(${u})`;o.textContent=''};
+if(LS('scd_owner',''))setOwner(LS('scd_owner',''));
+const ownerFile=$('#ownerFile');if(ownerFile)ownerFile.onchange=e=>e.target.files[0]&&shrink(e.target.files[0],500,u=>{setOwner(u);SV('scd_owner',u)});
+
+/* vacancies board */
+function board(){const p=LS('scd_posts',[]);$('#board').innerHTML=p.length?p.map(x=>`<article class=post>${x.img?`<img src="${x.img}" alt="">`:''}<div><button data-del="${x.id}" aria-label="Delete post">🗑</button><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><small>${new Date(x.ts).toLocaleDateString('en-IN')}</small></div></article>`).join(''):'<div class=empty>No updates yet. New forms and vacancies appear here when the owner posts them.</div>'}
+$('#board').onclick=e=>{const id=e.target.dataset.del;if(!id)return;if(prompt('Owner PIN to delete this post')!==CFG.pin)return toast('Wrong PIN');SV('scd_posts',LS('scd_posts',[]).filter(x=>x.id!=id));board()};
+$('#plusBtn').onclick=()=>{$('#pin1').hidden=false;$('#pin2').hidden=true;$('#pin').value='';$('#pm').showModal()};
+$('#pinOk').onclick=()=>{if($('#pin').value===CFG.pin){$('#pin1').hidden=true;$('#pin2').hidden=false}else toast('Wrong PIN')};
+$('#pub').onclick=()=>{const t=$('#ptitle').value.trim(),d=$('#pdesc').value.trim(),f=$('#pimg').files[0];if(!t)return toast('Add a title first');
+const save=img=>{const p=LS('scd_posts',[]);p.unshift({id:Date.now(),t,d,img,ts:Date.now()});SV('scd_posts',p);board();$('#pm').close();$('#ptitle').value=$('#pdesc').value='';$('#pimg').value='';toast('Published')};
+f?shrink(f,900,save):save('')};
+board();
+
+/* diary */
+function notes(){const n=LS('scd_notes',[]);$('#nl').innerHTML=n.length?n.map(x=>`<div class="note ${x.done?'done':''}"><input type=checkbox data-d="${x.id}" ${x.done?'checked':''} aria-label="Done"><span>${esc(x.t)}<small>${new Date(x.ts).toLocaleString('en-IN')}</small></span><button data-e="${x.id}" aria-label="Edit">✏️</button><button data-r="${x.id}" aria-label="Delete">🗑</button></div>`).join(''):'<div class=empty>No notes yet. Add pending customer work or reminders above.</div>'}
+$('#diaryBtn').onclick=()=>{$('#dPin').value='';$('#dPinErr').hidden=true;$('#dp').showModal();};
+$('#dPinOk').onclick=()=>{if($('#dPin').value===CFG.pin){$('#dp').close();notes();$('#dm').showModal()}else{$('#dPinErr').hidden=false;$('#dPin').select()}};
+$('#nadd').onclick=()=>{const v=$('#ntx').value.trim();if(!v)return toast('Write a note first');const n=LS('scd_notes',[]);n.unshift({id:Date.now(),t:v,ts:Date.now(),done:0});SV('scd_notes',n);$('#ntx').value='';notes()};
+$('#nl').onclick=e=>{const d=e.target.dataset,n=LS('scd_notes',[]);
+if(d.r)SV('scd_notes',n.filter(x=>x.id!=d.r));else if(d.e){const x=n.find(y=>y.id==d.e),v=prompt('Edit note',x.t);if(v!==null)x.t=v.trim()||x.t;SV('scd_notes',n)}else if(d.d){const x=n.find(y=>y.id==d.d);x.done=+e.target.checked;SV('scd_notes',n)}else return;notes()};
+</script></body></html>
