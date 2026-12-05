@@ -8,7 +8,7 @@
 h1,h2,h3,.btn,.card b{font-family:'Plus Jakarta Sans',sans-serif}
 .grad{background:linear-gradient(120deg,var(--c1),var(--bl),var(--c2),var(--c3),var(--c1));background-size:300% 300%;animation:glide 9s ease infinite;color:#fff}
 @keyframes glide{50%{background-position:100% 50%}}
-@media(prefers-reduced-motion:reduce){.grad{animation:none}.ticker-track{animation:none!important}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.grad{animation:none}*{transition:none!important}}
 :focus-visible{outline:3px solid var(--c3);outline-offset:2px}
 header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 8px #0001;display:flex;gap:10px;align-items:center;padding:8px 14px;flex-wrap:wrap}
 .logo{display:block;height:50px}
@@ -23,15 +23,6 @@ main{max-width:1150px;margin:auto;padding:14px}
 .brand-banner::after{content:"";position:absolute;inset:8px;border:1px solid #ffffff55;border-radius:18px;pointer-events:none}
 .brand-banner h1{position:relative;z-index:1;margin:0;font-size:clamp(28px,5vw,48px);letter-spacing:-.04em}.brand-banner p{position:relative;z-index:1;margin:6px 0 0;font-size:14px;opacity:.94}
 @media(max-width:680px){.brand-banner{padding:20px 14px}.brand-banner p{font-size:12px}}
-/* ---------- slow left-to-right service ticker ---------- */
-.service-ticker{margin:0 0 4px;overflow:hidden;border:1px solid #dbe3f3;border-radius:15px;background:#fff;box-shadow:0 2px 10px #0001;white-space:nowrap}
-.ticker-track{display:inline-flex;min-width:max-content;animation:tickerRight 95s linear infinite}
-.service-ticker:hover .ticker-track{animation-play-state:paused}
-.ticker-item{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;font-size:14px;font-weight:700}
-.ticker-item:nth-child(odd){color:#DC2626}.ticker-item:nth-child(even){color:#2563EB}
-.ticker-divider{color:#94a3b8;font-size:19px}
-@keyframes tickerRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-@media(max-width:680px){.ticker-item{padding:10px 13px;font-size:13px}}
 
 h2{font-size:22px;margin:30px 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
@@ -78,29 +69,6 @@ dialog{border:0;border-radius:24px;padding:0;width:min(780px,96vw);max-height:92
 </header>
 <main>
 <section class="brand-banner" aria-label="ST Resizer and Shubham Telecom"><h1>Shubham Telecom</h1><p>Powered by Shubham Telecom • Kadirabad, Darbhanga</p></section>
-<div class="service-ticker" aria-label="Cyber cafe services">
-  <div class="ticker-track">
-    <span class="ticker-item">Online Form Filling: Job forms (SSC, Railway, Banking), college admissions, scholarships aur exam forms bharna.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Admit Card &amp; Result: Exam admit card nikalna, result check karna aur print dena.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">ID &amp; Document Services: PAN card, Voter ID, Ayushman card, passport ya driving licence slot booking ke liye apply aur print karna.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Sarkari Yojana &amp; Certificates: Income, caste, residence certificate, pension, ration card, PM Kisan ya e-Shram jaise kaam.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Ticket Booking: Train (IRCTC), bus, flight aur hotel booking.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Printing, Scanning &amp; Photocopy: Black-and-white ya colour print, document scanning, PDF banana, photocopy aur lamination.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Photo &amp; Typing Work: Passport-size photo khichna/edit karna, resume ya biodata type karna.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Payments &amp; Banking: Bijli/mobile bill payment, recharge, money transfer ya bank account se jude basic online kaam.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Internet &amp; Gaming: Hourly internet browsing, email access aur kai jagah PC gaming.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Online Form Filling: Job forms (SSC, Railway, Banking), college admissions, scholarships aur exam forms bharna.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Admit Card &amp; Result: Exam admit card nikalna, result check karna aur print dena.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">ID &amp; Document Services: PAN card, Voter ID, Ayushman card, passport ya driving licence slot booking ke liye apply aur print karna.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Sarkari Yojana &amp; Certificates: Income, caste, residence certificate, pension, ration card, PM Kisan ya e-Shram jaise kaam.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Ticket Booking: Train (IRCTC), bus, flight aur hotel booking.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Printing, Scanning &amp; Photocopy: Black-and-white ya colour print, document scanning, PDF banana, photocopy aur lamination.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Photo &amp; Typing Work: Passport-size photo khichna/edit karna, resume ya biodata type karna.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Payments &amp; Banking: Bijli/mobile bill payment, recharge, money transfer ya bank account se jude basic online kaam.</span><span class="ticker-divider">◆</span>
-    <span class="ticker-item">Internet &amp; Gaming: Hourly internet browsing, email access aur kai jagah PC gaming.</span><span class="ticker-divider">◆</span>
-  </div>
-</div>
-
 <h2>Exam &amp; Form Quick Presets</h2><div class="grid pre" id="presets"></div>
 <h2>Latest Forms &amp; Vacancies</h2><div class="board" id="board"></div>
 <div class="ad-wrap"><script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/894b3c911781ffba93254fb4d653e1d5"></script><div id="container-894b3c911781ffba93254fb4d653e1d5"></div></div>
